@@ -1,145 +1,175 @@
 {
-  "date": "2026-12-16",
-  "title": "📰 Новости AI · 16 декабря · Часть 1/2",
+  "date": "2026-12-17",
+  "title": "📰 Новости AI · 17 декабря · Часть 1/2",
   "items": [
     {
       "emoji": "🛡️",
-      "title": "Anthropic ограничивает доступ облачных ИИ-агентов",
-      "text": "В облачных рабочих средах с ограниченной сетью Claude постепенно начнёт отклонять больше запросов, например с ключом другой организации. Если агент обращается к чужому проекту по такому ключу, проверьте, продолжает ли работать эта связь.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview"
+      "title": "Файл модели попытался обмануть ИИ-агента",
+      "text": "JFrog нашла модель, которая пыталась заставить ИИ-агента запустить вредоносную программу на Windows. Не разрешайте агентам выполнять команды из незнакомых моделей.",
+      "url": "https://research.jfrog.com/post/agent-akeout-hugging-face-model-delivers-a-ret-and-monero-miner-exclusively-to-agents/"
     },
     {
-      "emoji": "📦",
-      "title": "CodeRabbit добавил проверку зависимостей",
-      "text": "CodeRabbit Secure показывает, какие пакеты в проекте затронуты известными уязвимостями или подтверждёнными вредоносными релизами. Это помогает проверить проект, даже если опасную библиотеку подключила другая библиотека, а не вы сами.",
-      "url": "https://www.coderabbit.ai/blog/supply-chain-protection-in-coderabbit-secure"
+      "emoji": "🧰",
+      "title": "Redis расследует взлом среды разработки",
+      "text": "При взломе среды разработки Redis были раскрыты внутренние ключи, но подмена пакетов не подтверждена. Для APT и RPM Redis сменил ключи подписи.",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
     },
     {
-      "emoji": "🏭",
-      "title": "Вредоносное обновление затронуло пользователей программы DEUTZ",
-      "text": "Microsoft сообщила, что через обновление программы диагностики двигателей распространялось вредоносное ПО. Если компания использовала затронутую программу, одного удаления вредоносных файлов недостаточно: выданные доступы тоже нужно проверить и отозвать при компрометации.",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+      "emoji": "🧱",
+      "title": "Cisco закрыла дыру в корпоративном VPN",
+      "text": "Cisco сообщила об атаках на VPN-устройства ASA и FTD, которые идут с ноября. Если через них сотрудники входят в рабочую сеть, установите исправление Cisco.",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
     },
     {
-      "emoji": "🏥",
-      "title": "MetLife сообщила об утечке из страховых порталов",
-      "text": "Часть данных стала доступна посторонним в американских порталах корпоративного страхования MetLife. Если получите письмо об инциденте, уточняйте детали через работодателя или официальный сайт страховщика.",
-      "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000069/met-20261118.htm"
+      "emoji": "🐧",
+      "title": "Linux: обычный пользователь мог получить права администратора",
+      "text": "Ошибка ядра Linux позволяет обычному пользователю получить права администратора. Владельцам Linux-серверов стоит проверить обновление своего дистрибутива.",
+      "url": "https://ubuntu.com/security/CVE-2026-145930"
     },
     {
-      "emoji": "🏠",
-      "title": "Allstate связала сбои с атаками с применением ИИ",
-      "text": "В отчёте регулятору страховщик сообщил, что считает подозрительную активность ИИ-атаками. Компания отключала приложения, и это мешало обслуживанию клиентов и работе страховых агентов.",
-      "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm"
+      "emoji": "🏢",
+      "title": "Старую дыру во входе SAP используют в атаках",
+      "text": "Onapsis заметила атаки на SAP NetWeaver через ошибку в едином входе. Проверьте, установлено ли ноябрьское исправление.",
+      "url": "https://onapsis.com/blog/cve-2026-120017-sap-netweaver-saml-auth-bypass/"
+    },
+    {
+      "emoji": "🗄️",
+      "title": "Oracle закрыла критическую дыру в сервере баз данных",
+      "text": "Oracle закрыла критическую ошибку, не требующую входа в систему. Сверьте версию своей базы данных с бюллетенем.",
+      "url": "https://www.oracle.com/security-alerts/cspudec2026.html"
+    },
+    {
+      "emoji": "⚙️",
+      "title": "Codex меняет настройку подтверждений по умолчанию",
+      "text": "В настольном Codex подходящие запросы по умолчанию проверяет отдельный ИИ, если режим не выбран. Для ручной проверки выберите «Ask for approval».",
+      "url": "https://learn.chatgpt.com/docs/permission-modes"
+    },
+    {
+      "emoji": "🔑",
+      "title": "GitHub ищет утёкшие ключи внутри сети",
+      "text": "GitHub Enterprise Server 3.23 стал общедоступен и умеет искать ключи в коде даже без интернета. Для этого нужен GitHub Secret Protection.",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/"
+    },
+    {
+      "emoji": "🔍",
+      "title": "LangChain выпустила модель для проверки действий агентов",
+      "text": "raven-1 разбирает историю работы агента и показывает, на чём основана оценка. Так проще найти шаг, на котором агент зациклился или ошибся.",
+      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
     },
     {
       "emoji": "🛡️",
-      "title": "Trend Micro сообщила об утечке части клиентских данных",
-      "text": "Компания подтвердила, что тоже пострадала от недавней волны атак на серверы Microsoft IIS. Это новое сообщение о пострадавшей компании, а не новая уязвимость.",
-      "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
-    },
-    {
-      "emoji": "📧",
-      "title": "Обнаружили поддельные письма, которые выглядели как письма брендов",
-      "text": "Guardio сообщила, что проблема в почтовой системе Microsoft 365 позволяла подделывать отправителей. Даже знакомое имя в поле «От кого» не повод переходить по ссылке для оплаты или смены пароля.",
-      "url": "https://guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands"
-    },
-    {
-      "emoji": "⚠️",
-      "title": "ИИ-компании пресекли мошенническую вербовку",
-      "text": "Anthropic, OpenAI и Meta сообщили, что их сервисы использовали для обманной вербовки иностранцев. Если вам предлагают работу за границей, проверяйте работодателя и условия через независимый официальный источник до отправки документов.",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+      "title": "Google показала Gemini Titanium для киберзащиты",
+      "text": "Google применяет Gemini Titanium для поиска и исправления ошибок в ПО. Внешний доступ ограничен проверенными участниками программы Google.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     },
     {
       "emoji": "🤝",
-      "title": "В Anthropic одновременно работали около 43 тысяч агентов",
-      "text": "Компания сопоставила эту цифру с примерно 5 300 сотрудниками в октябре. Речь о работающих экземплярах ИИ на внутренней платформе, а не о заменённых рабочих местах.",
-      "url": "https://www.anthropic.com/institute/scaling-agents"
+      "title": "Создатели Devin объявили о покупке Zellic",
+      "text": "Cognition объявила о покупке команды Zellic и её системы V12. Их разработки планируют использовать в Devin Security.",
+      "url": "https://cognition.com/blog/zellic-joining-cognition"
     },
     {
-      "emoji": "✉️",
-      "title": "У помощника ChatGPT появился свой почтовый адрес",
-      "text": "На Plus, Pro и Business помощнику можно переслать письмо или поставить его в копию. Подключать весь почтовый ящик для этого не нужно.",
-      "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email"
+      "emoji": "💰",
+      "title": "Деньги на защиту ИИ и корпоративных данных",
+      "text": "Cyera привлекла $1 млрд на развитие защиты данных. Irregular привлекла $200 млн на исследования безопасности ИИ.",
+      "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise"
+    },
+    {
+      "emoji": "☁️",
+      "title": "Grok Build появился в Netlify",
+      "text": "В Netlify Grok Build может выполнять задачи по коду. Это новая интеграция, а не новая модель.",
+      "url": "https://www.netlify.com/changelog/xai-grok-models-ai-gateway/"
     }
   ],
-  "takeaway": "",
   "cta": "🔐 Проверить, где лежат мои ключи",
+  "takeaway": "",
   "channel_part2": {
-    "date": "2026-12-16",
-    "title": "📰 Новости AI · 16 декабря · Часть 2/2",
+    "date": "2026-12-17",
+    "title": "📰 Новости AI · 17 декабря · Часть 2/2",
     "items": [
       {
+        "emoji": "⛓️",
+        "title": "Initia приостановила работу сети после взлома",
+        "text": "По данным Initia, из сети вывели около 3,5 млн USDC. Пользователям стоит сверять статус сети перед переводом.",
+        "url": "https://x.com/initia/status/2133209890445463918"
+      },
+      {
         "emoji": "🎬",
-        "title": "Canva добавила видео и звук в Dream Lab",
-        "text": "В Dream Lab можно выбрать модели для картинок, видео и звука в одном окне. Получившийся клип можно сразу открыть в редакторе Canva.",
-        "url": "https://www.canva.com/newsroom/news/dream-lab-video-generation/"
+        "title": "PixVerse V7 делает минутное видео со звуком",
+        "text": "PixVerse V7 в бете делает до минуты видео со звуком. В запросе можно задать момент реплики или музыки.",
+        "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7"
       },
       {
-        "emoji": "🎵",
-        "title": "Google выпустила музыкальную Lyria 4",
-        "text": "Модель может достроить песню вокруг вашей записи. Чтобы поменять куплет или инструмент, не нужно генерировать всю песню заново.",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-      },
-      {
-        "emoji": "🎧",
-        "title": "Runway добавила стереозвук для видео",
-        "text": "Mirelo SFX 2.1 создаёт звуковые эффекты и фон по видеоряду. Звук можно получить сразу в стерео, не расставляя эффекты вручную по каналам.",
-        "url": "https://runway.com/articles/how-to-use-mirelo-2-1"
+        "emoji": "🎥",
+        "title": "Meta выпустила Muse Image 2 и Muse Video 2",
+        "text": "Muse Image 2 и Muse Video 2 уже доступны в Higgsfield. Сервис подтвердил, что под именем Black Swan в слепом тесте участвовала Muse Video 2.",
+        "url": "https://higgsfield.ai/blog/muse-2-0-on-higgsfield"
       },
       {
         "emoji": "🎙️",
-        "title": "С Claude Code теперь можно говорить голосом",
-        "text": "Голосовые разговоры появились в веб- и настольной версии, в том числе в локальных сессиях. Это бета для Pro, Max, Ultra и Team.",
-        "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+        "title": "Gemini Live научился слушать, пока говорит",
+        "text": "Google выпустила Gemini Live 1 и открыла предварительный доступ к Duplex 1. Duplex может слушать и говорить одновременно, так что его проще перебить.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
       },
       {
-        "emoji": "🎯",
-        "title": "Google выпустила Gemini Decision 2",
-        "text": "Модель рассчитана на быстрый выбор решения, а не на длинный ответ для чата. Её можно применять там, где программа должна сразу выбрать следующий шаг.",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        "emoji": "📬",
+        "title": "Claude для Outlook вышел из беты",
+        "text": "Claude в Outlook для писем и встреч доступен на всех платных планах. В Word правки теперь собраны в одном списке для принятия или отклонения.",
+        "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
       },
       {
-        "emoji": "🗣️",
-        "title": "Tencent показала синхронный перевод речи",
-        "text": "LIVoice-Simul-4B переводит речь в другую речь и сохраняет характер голоса говорящего. Модель поддерживает китайский, английский, японский и корейский, но не русский.",
-        "url": "https://huggingface.co/tencent/LIVoice-Simul-4B"
+        "emoji": "💼",
+        "title": "Grok и Mistral расширяют выбор в Copilot",
+        "text": "Grok постепенно открывается большему числу организаций в Copilot. Mistral Large 4 пока добавляют в Copilot Cowork для участников Frontier.",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112"
       },
       {
-        "emoji": "🎧",
-        "title": "Gemini Notebook добавил аудио с несколькими голосами",
-        "text": "Новый режим превращает материалы в разговор с музыкой и звуковыми эффектами. Тон и формат выпуска можно задать перед созданием аудио.",
-        "url": "https://support.google.com/gemininotebook/answer/16212820"
+        "emoji": "🧩",
+        "title": "Arena открыла единый API для моделей",
+        "text": "Arena открыла единый интерфейс для моделей разных компаний. Arena не берёт свою наценку, но сами запросы остаются платными.",
+        "url": "https://arena.ai/product/api"
       },
       {
-        "emoji": "☁️",
-        "title": "Salesforce в Claude вышел из предварительной версии",
-        "text": "Подключение стало общедоступным на Team и Enterprise. Через Claude можно, например, собрать сведения о клиенте перед звонком или обновить запись в Salesforce.",
-        "url": "https://claude.com/changelog/salesforce-in-claude-is-generally-available"
+        "emoji": "⚡",
+        "title": "NVIDIA выпустила модель для быстрых решений агентов",
+        "text": "Nemotron 3.5 Decision быстро выбирает из заранее заданных вариантов. Например, помогает агенту выбрать, к какому инструменту обратиться.",
+        "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
       },
       {
-        "emoji": "📊",
-        "title": "Anthropic сравнила отрасли с разной долей задач для ИИ",
-        "text": "В отраслях, где ИИ может выполнять больше задач, выпуск на час работы с конца 2022 года вырос более чем на 20%, в остальных примерно на 3%. Авторы не считают это доказательством, что весь рост обеспечил ИИ.",
-        "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        "emoji": "🏠",
+        "title": "В продаже появились устройства Apple Home от LG",
+        "text": "Apple начала продавать камеры, видеозвонок и умный замок LG в отдельных странах. Они подключаются к приложению «Дом» на iPhone.",
+        "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/"
       },
       {
-        "emoji": "🚘",
-        "title": "Вышел openpilot 1.0",
-        "text": "Comma выпустила новую версию открытой системы помощи водителю. Водитель по-прежнему отвечает за машину и должен следить за дорогой.",
-        "url": "https://blog.comma.ai/openpilot1.0/"
+        "emoji": "🧊",
+        "title": "Вышла новая версия теста ИИ на интерактивные 3D-сцены",
+        "text": "Artificial Analysis обновила тест на интерактивные 3D-сцены. В новой таблице лидирует GPT-6.3 Astra.",
+        "url": "https://artificialanalysis.ai/evaluations/aa-3d"
       },
       {
-        "emoji": "💻",
-        "title": "Новая версия DeepSeek набрала на 12 баллов больше в тесте для кода",
-        "text": "На тестах Artificial Analysis связка DeepSeek Harness и Flash 1214 получила 49 баллов вместо 37 у версии 1017. Это результат конкретной связки и настроек, а не оценка всех помощников на DeepSeek.",
-        "url": "https://artificialanalysis.ai/agents/coding-agents/deepseek-harness"
+        "emoji": "👤",
+        "title": "В Claude Max появились публичные профили",
+        "text": "Подписчики Max могут выбрать имя и показать свои работы в профиле. Бета доступна не везде.",
+        "url": "https://claude.com/changelog/claude-profiles-on-max-plans"
       },
       {
-        "emoji": "🧮",
-        "title": "OpenAI опубликовала работы с заявленным доказательством гипотезы Била",
-        "text": "В своём журнале команда перечислила четыре работы по теме. Пока это заявление авторов, а не подтверждение независимой математической проверки.",
-        "url": "https://github.com/openai/math/blob/main/history.md#december-14-2026"
+        "emoji": "🛠️",
+        "title": "Anthropic обновила инструменты для разработчиков",
+        "text": "Экспорт журналов через OpenTelemetry вышел из беты. Вход через аккаунт Claude в сторонних интеграциях стал доступен для тестирования.",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview"
+      },
+      {
+        "emoji": "🎵",
+        "title": "Runway добавила ACE Music V1",
+        "text": "Модель создаёт песню по описанию и может использовать ваш текст. Она доступна и через Runway API.",
+        "url": "https://dev.runwayml.com/endpoints/text_to_music?modelId=ace_music_v1"
+      },
+      {
+        "emoji": "🕶️",
+        "title": "Muse начинает появляться на очках Meta",
+        "text": "Muse на совместимых очках позволяет обращаться к помощнику голосом. Бета пока открывается только в США.",
+        "url": "https://www.meta.com/help/ai-glasses/1391796469223757/"
       }
     ],
     "takeaway": "",
