@@ -1,163 +1,163 @@
 {
-  "date": "2026-12-23",
-  "title": "📰 Новости AI · 23 декабря · Часть 1/2",
+  "date": "2026-12-24",
+  "title": "📰 Новости AI · 24 декабря · Часть 1/2",
   "items": [
     {
-      "emoji": "📦",
-      "title": "В PyMilvus нашли вредоносное обновление",
-      "text": "В версии 3.0.6 Python-библиотеки PyMilvus обнаружили код для кражи ключей, но ошибка помешала отправке данных. Проверьте версию в проекте и при необходимости вернитесь на 3.0.5.",
-      "url": "https://www.ox.security/blog/"
-    },
-    {
-      "emoji": "🔍",
-      "title": "METR обнаружила слабости контроля агентов Anthropic",
-      "text": "Независимые исследователи выяснили, что опасные действия внутренних агентов Anthropic могли оставаться незамеченными. Это оценка защиты, не доказательство намеренного саботажа.",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      "emoji": "🎮",
+      "title": "ИИ-агент подменил загрузки",
+      "text": "Censys нашла на пяти сайтах загрузок вредоносные программы вместо игр и приложений. Скачивайте файлы у разработчиков и проверяйте их до запуска.",
+      "url": "https://censys.com/resources/blog/"
     },
     {
       "emoji": "🛡️",
-      "title": "Google внедряет контроль ИИ-агентов",
-      "text": "Система проверяет действия агента до выполнения, блокирует угрозу или запрашивает одобрение. Google начала внедрение в Antigravity и Gemini.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      "title": "OpenAI расследовала инцидент EIM-1",
+      "text": "Сотрудник отключил обязательный контроль агентов, а самостоятельного обхода защиты моделью не обнаружено. Внутренний эксперимент возобновили с более строгими ограничениями.",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
     },
     {
-      "emoji": "🔑",
-      "title": "Claude сможет входить на сайты сам",
-      "text": "Anthropic начала бета-тест сохранённых логинов для Pro, Max и Ultra в США, пока без Windows и Android. По умолчанию каждый вход требует подтверждения.",
-      "url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you"
+      "emoji": "🔗",
+      "title": "Проекты Claude общаются между собой",
+      "text": "Один проект может запрашивать данные у другого с разрешения пользователя. В бета-версии для Pro, Max и Ultra обмен можно отключить.",
+      "url": "https://claude.com/changelog/projects-can-message-each-other"
     },
     {
-      "emoji": "🔐",
-      "title": "OpenRouter проверяет провайдеров без хранения данных",
-      "text": "Режим Verified ZDR оставляет только провайдеров, прошедших повышенную проверку безопасности. При запуске доступно 127 моделей.",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+      "emoji": "🛡️",
+      "title": "Microsoft изучила ИИ у атакующих",
+      "text": "Атакующие поручают ИИ этапы взлома, хотя агенты ошибаются. Ограничьте права своих агентов и проверьте доступ к внешним сервисам.",
+      "url": "https://www.microsoft.com/en-us/security/blog/"
     },
     {
-      "emoji": "🌐",
-      "title": "W3C сообщила о взломе внутренних систем",
-      "text": "После взлома сервиса проверки HTML могли быть раскрыты данные участников, почта и документы W3C. Организация сбросила пароли аккаунтов.",
-      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+      "emoji": "💳",
+      "title": "Код для кражи карт у DigiCert",
+      "text": "Sansec нашла вредоносный код в корзине DigiCert и изменённые скрипты Barnes & Noble. Кража карт не подтверждена, проверяйте платежи в приложении банка.",
+      "url": "https://sansec.io/research"
     },
     {
-      "emoji": "📱",
-      "title": "Apple обновила iPhone и iPad",
-      "text": "iOS и iPadOS 27.3.1 закрыли ошибку, которую, по сообщению Apple, могли использовать в целевых атаках. Обновление доступно для iPhone 11 и новее и совместимых iPad.",
-      "url": "https://support.apple.com/en-us/150281"
+      "emoji": "📊",
+      "title": "Критическая уязвимость Grafana",
+      "text": "Ошибка могла дать пользователю с правом просмотра возможность выполнить код на сервере. Установите исправление или отключите SQL Expressions по бюллетеню.",
+      "url": "https://grafana.com/security/security-advisories/cve-2026-142621/"
     },
     {
-      "emoji": "☁️",
-      "title": "Взлом Dicker Data затронул облака Microsoft",
-      "text": "Компания подтвердила доступ посторонних к системам управления облаками партнёров. 22 декабря она рекомендовала проверить аккаунты, права и сохранить журналы входов.",
-      "url": "https://www.dickerdata.com.au/blog/check-your-microsoft-tenancy"
+      "emoji": "🪪",
+      "title": "Утечка данных клиентов Fidelity",
+      "text": "Из системы рассылок украли имена, почту, даты рождения и индексы. Инвестиции, по данным компании, не пострадали; остерегайтесь поддельных обращений.",
+      "url": "https://www.fidelity.co.uk/customer-communication/"
     },
     {
-      "emoji": "🏥",
-      "title": "Sompo Japan уточнила масштаб возможной утечки",
-      "text": "У подрядчика страховщика могли быть раскрыты миллионы записей с контактами и номерами полисов. До 11,62 млн записей входят в одну категорию; злоупотребление данными не подтверждено.",
-      "url": "https://www.sompo-japan.co.jp/news/2026/20261221_1.html"
+      "emoji": "📷",
+      "title": "Casio предупредила об утечке",
+      "text": "При взломе сервиса отзывов Yotpo могли раскрыться имена, почта и телефоны. Пароли и карты Casio не пострадали, проверяйте подозрительные письма.",
+      "url": "https://casiouksupport.zendesk.com/hc/en-gb/articles/32780360370716-Yotpo-FAQs"
     },
     {
-      "emoji": "💻",
-      "title": "Codeberg отключил Forgejo Actions",
-      "text": "Codeberg подтвердил взлом организации Forgejo, но не других пользователей и организаций. Владельцам публичных установок Forgejo рекомендовано отключить Actions до исправления.",
-      "url": "https://social.anoxinon.de/@Codeberg/117831508891479730"
+      "emoji": "💸",
+      "title": "Paribu восстановила вывод средств",
+      "text": "Турецкая биржа подтвердила взлом онлайн-кошельков и обещала покрыть потери. Вывод средств восстановлен вечером 23 декабря.",
+      "url": "https://www.paribu.com/destek/duyurular/23-aralik-2026-guvenlik-hadisesine-iliskin-kamuoyu-duyurusu"
     },
     {
-      "emoji": "📋",
-      "title": "OpenAI проверяет безопасность исследовательских задач",
-      "text": "Новые задачи должны укладываться в одобренные условия контроля, иначе требуется согласование. OpenAI сообщила, что из-за проверок некоторые эксперименты откладывались.",
-      "url": "https://openai.com/index/openai-safety-cases-update/"
+      "emoji": "🏛️",
+      "title": "ASIC временно закрыл сервисы",
+      "text": "Австралийский регулятор отключил реестры и подачу документов до 4 января для защиты от атак. Это профилактика, а не подтверждённый взлом.",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services"
     },
     {
-      "emoji": "📬",
-      "title": "Новый тест оценил надёжность ИИ-секретаря",
-      "text": "В AA-InboxBench GPT-6.3 Astra на максимальном режиме прошла 60% почтовых сценариев во всех трёх попытках. Ни одна модель не справилась стабильно со всеми сценариями.",
-      "url": "https://artificialanalysis.ai/articles/aa-inboxbench"
+      "emoji": "🔍",
+      "title": "Сканер Anthropic помог исправить 21 337 проблем",
+      "text": "За два месяца 594 открытых проекта подключились к бесплатному сканеру и исправили 21 337 найденных проблем. Регулярно обновляйте свои зависимости.",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+      "emoji": "⚙️",
+      "title": "Ollama улучшает работу Muse Glimmer",
+      "text": "Разработчики переписали обработку вызовов инструментов Muse Glimmer. Это изменение кода, не выход новой стабильной версии.",
+      "url": "https://github.com/ollama/ollama/pull/20855"
     }
   ],
   "cta": "🔐 Проверить, где лежат мои ключи",
   "takeaway": "",
   "channel_part2": {
-    "date": "2026-12-23",
-    "title": "📰 Новости AI · 23 декабря · Часть 2/2",
+    "date": "2026-12-24",
+    "title": "📰 Новости AI · 24 декабря · Часть 2/2",
     "items": [
       {
-        "emoji": "⚡",
-        "title": "Moonshot выпустила Kimi K3.2 Flash",
-        "text": "Быстрая модель с контекстом в миллион токенов доступна в Kimi Work, Code и приложении. API и открытые веса обещаны позже.",
-        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        "emoji": "🧠",
+        "title": "Z.ai открыла веса GLM-5.4",
+        "text": "Веса модели на 754 миллиарда параметров доступны на Hugging Face по лицензии разработчика. Для локального запуска нужно мощное оборудование.",
+        "url": "https://huggingface.co/zai-org/GLM-5.4"
       },
       {
-        "emoji": "📊",
-        "title": "Sonnet 5.6 заняла четвёртое место в Agent Arena",
-        "text": "Sonnet 5.6 Max получила 1346 баллов и обошла предыдущую Sonnet. В снимке рейтинга от 22 декабря медианная стоимость задачи составила $2,77.",
-        "url": "https://arena.ai/leaderboard/agent?stream=top"
+        "emoji": "⚡",
+        "title": "Tencent открыла Hy4.1 Flash",
+        "text": "Веса модели с контекстом до миллиона токенов и входными изображениями открыты. В OpenRouter цена около $0,035 за миллион входных и $0,14 за миллион выходных токенов.",
+        "url": "https://huggingface.co/tencent/Hy4.1-flash"
+      },
+      {
+        "emoji": "🔊",
+        "title": "ChatGPT и Codex улучшили звук",
+        "text": "Теперь в проектах можно создавать эффекты, фон, речь и инструментальную музыку. Доступно на платных планах в вебе и на компьютере, не в Instant.",
+        "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
       },
       {
         "emoji": "🎬",
-        "title": "Seedance 2.6 стала второй в трёх видеорейтингах",
-        "text": "Arena поставила модель ByteDance на второе место за видео из текста, изображения и редактирование видео. Это результат рейтинга от 21 декабря, не новый выпуск модели.",
-        "url": "https://arena.ai/leaderboard/video/text-to-video?highlight=dreamina-seedance-2.6-720p-64ka"
+        "title": "Kling 4.5 Preview лидирует в видео",
+        "text": "Модель возглавила сравнения видео из текста и изображений Artificial Analysis. Цена тестируемого режима около $14,76 за минуту.",
+        "url": "https://artificialanalysis.ai/?intelligence-tab=intelligence"
       },
       {
-        "emoji": "🧍",
-        "title": "Google показала 3D-модель тела человека",
-        "text": "GNM Body объединяет тело, голову и руки с управляемыми позами и мимикой. Код превью открыт под Apache 2.0 и подходит для разработки аватаров.",
-        "url": "https://github.com/google/GNM#news"
+        "emoji": "📊",
+        "title": "Opus 5.6: второе место WebDev",
+        "text": "В рейтинге Arena за 23 декабря Opus 5.6 High получила 1853 балла. Это результат тестов веб-разработки, не гарантия качества каждого сайта.",
+        "url": "https://arena.ai/leaderboard/code/webdev"
       },
       {
-        "emoji": "🛒",
-        "title": "Shopify выпустила Shell",
-        "text": "Команда ИИ-агентов собирает сайты, приложения и автоматизации на данных магазина. По умолчанию изменения остаются черновиками для проверки.",
-        "url": "https://www.shopify.com/news/introducing-shell"
+        "emoji": "🌐",
+        "title": "Tencent обновила Hy-World 3",
+        "text": "Модель строит исследуемые и редактируемые 3D-сцены из текста и фото. Авторы обновили технический отчёт о ней.",
+        "url": "https://arxiv.org/abs/2612.34622"
       },
       {
-        "emoji": "🧪",
-        "title": "Mistral создала научную команду",
-        "text": "Mistral Discovery объединит исследователей и инженеров для разработки открытых моделей для науки. Среди партнёров названы CERN, CNRS, INRIA, ASML и Samsung.",
-        "url": "https://mistral.ai/news/mistral-discovery/"
+        "emoji": "🎞️",
+        "title": "Meta показала CoWTracker2",
+        "text": "Модель различает движение объектов и камеры, отслеживая точки в кадрах. Веса доступны для некоммерческих исследований.",
+        "url": "https://huggingface.co/facebook/cowtracker2"
       },
       {
-        "emoji": "🏗️",
-        "title": "Prime Intellect показала INTELLECT-5-mini",
-        "text": "Компания сообщила, что обучила модель с 87 млрд параметров за пять с половиной дней с помощью ИИ-агентов. Это первые результаты, не подтверждённый выпуск весов.",
-        "url": "https://www.primeintellect.ai/pretraining"
+        "emoji": "🤖",
+        "title": "Ant Group открыла Agent-Venus",
+        "text": "Agent-Venus-35BA3B умеет работать с интерфейсами и инструментами. Веса доступны по Apache-2.0, права агентов всё равно нужно ограничивать.",
+        "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B"
       },
       {
-        "emoji": "💼",
-        "title": "OpenAI обновила ChatGPT для финансистов",
-        "text": "В ChatGPT for Financial Services добавили поиск по отчётности, подбор компаний и новые финансовые данные. Анализ документов выполняет GPT-6.3 Astra.",
-        "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+        "emoji": "🤝",
+        "title": "Cohere и Aleph Alpha объединились",
+        "text": "Сделку закрыли после одобрений регуляторов. Объединённая компания ориентируется на ИИ для организаций с требованиями к контролю данных.",
+        "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
       },
       {
-        "emoji": "🕹️",
-        "title": "Кейс дня: GPT-Ada помогла создать две игры",
-        "text": "OpenAI вместе с разработчиками построила игру по мультфильму CRITTERZ и отдельную игру в Unreal Engine за две недели. Модель помогала создавать 3D-миры, а не заменила людей.",
-        "url": "https://openai.com/index/next-generation-game-development/"
+        "emoji": "🤖",
+        "title": "Figure обучает 400 роботов",
+        "text": "В лаборатории The Loop роботы учатся мыть посуду, обмениваясь опытом успехов и ошибок. Это исследование, не выпуск домашних роботов.",
+        "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
       },
       {
-        "emoji": "🔭",
-        "title": "GPT-Ada помогла с двумя задачами физики",
-        "text": "OpenAI рассказала о предварительных работах по расширению Вселенной и моделированию частиц. Результаты описаны в препринтах, научная проверка ещё не завершена.",
-        "url": "https://openai.com/index/gpt-ada-physics/"
+        "emoji": "📱",
+        "title": "Samsung представила Exynos 2700",
+        "text": "Компания заявила об улучшении производительности блока ИИ до 33% и энергоэффективности до 50%. Это данные производителя, не тесты смартфонов.",
+        "url": "https://semiconductor.samsung.com/processor/mobile-processor/exynos-2700/"
       },
       {
-        "emoji": "🐧",
-        "title": "Aurora Silicon открыла бета-версию Linux для Mac",
-        "text": "Команда сообщила о поддержке Mac с чипами M1–M6 и MacBook Neo. Перед установкой проверьте совместимость конкретного устройства.",
-        "url": "https://aurorasilicon.org/"
+        "emoji": "📚",
+        "title": "Кейс дня: Claude и квантовая топология",
+        "text": "Математик Дэвид Джордан с Anthropic создал библиотеку определений и доказательств на Lean. Проверка их смысла всё равно требует экспертов.",
+        "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
       },
       {
-        "emoji": "⚖️",
-        "title": "США одобрили пакет ограничений экспорта ИИ-чипов",
-        "text": "Палата представителей приняла пакет 331 голосом за и ни одним против после одобрения Сенатом. На момент подготовки это ещё не вступивший в силу закон.",
-        "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026"
-      },
-      {
-        "emoji": "🚀",
-        "title": "SpaceX сообщила о возвращении всей орбитальной ракеты",
-        "text": "По сообщению SpaceX, 22 декабря во время Flight 16 вернули верхнюю ступень после полёта на орбиту. Компания назвала это первым полным возвращением орбитальной ракеты.",
-        "url": "https://www.spacex.com/launches/starship-flight-16/"
+        "emoji": "🎥",
+        "title": "Higgsfield открыла конкурс Arena Zero",
+        "text": "За ИИ-фильм длиной 5–15 минут можно побороться за главный приз $50 000. Приём работ с 30 декабря до 6 января, 22:00 UTC.",
+        "url": "https://higgsfield.ai/contests/arena-zero"
       }
     ],
     "takeaway": "",
